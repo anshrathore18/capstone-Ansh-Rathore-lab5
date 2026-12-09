@@ -42,3 +42,19 @@ Static responsive website.
 
 ## Author
 Ansh Rathore
+
+## Responsive Design
+
+### Breakpoints Used
+- 1024px: Adjusts category and restaurant grids.
+- 768px: Makes navigation and hero sections mobile-friendly.
+- 480px: Optimizes the layout for small mobile screens.
+
+### Layout Techniques
+- CSS Flexbox
+- CSS Grid
+- CSS Media Queries
+
+## Live Website
+
+https://anshrathore18.github.io/capstone-ansh-rathore-lab5/
