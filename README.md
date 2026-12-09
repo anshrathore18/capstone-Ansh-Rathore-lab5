@@ -57,4 +57,4 @@ Ansh Rathore
 
 ## Live Website
 
-https://anshrathore18.github.io/capstone-ansh-rathore-lab5/
+https://anshrathore18.github.io/capstone-Ansh-Rathore-lab5/
